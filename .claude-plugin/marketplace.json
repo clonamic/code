@@ -1,0 +1,14 @@
+{
+  "name": "clonamic-code",
+  "owner": {
+    "name": "Clonamic"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-code",
+      "source": "./",
+      "version": "2.2.0",
+      "description": "Evidence-based modular design: library-style modules with single responsibilities, explicit contracts, and migration order."
+    }
+  ]
+}

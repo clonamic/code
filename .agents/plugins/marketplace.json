@@ -1,0 +1,20 @@
+{
+  "name": "clonamic-code",
+  "interface": {
+    "displayName": "Clonamic Code"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-code",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    }
+  ]
+}
